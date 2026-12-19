@@ -16,6 +16,9 @@
   },
   "rules": {
     "7bit_ascii": true,
+    "xml_bom": true,
+    "xml_indentation": true,
+    "aff_and_xml": true,
     "abapdoc": false,
     "identical_move": true,
     "index_completely_contained": true,
