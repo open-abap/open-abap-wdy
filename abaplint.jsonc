@@ -19,6 +19,7 @@
     "abapdoc": false,
     "identical_move": true,
     "index_completely_contained": true,
+    "no_exclamation_escape": true,
     "no_comments_between_methods": true,
     "add_test_attributes": true,
     "align_parameters": true,
