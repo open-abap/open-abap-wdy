@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/open-abap/open-abap-wdy#readme",
   "dependencies": {
-    "@abaplint/cli": "^2.120.149"
+    "@abaplint/cli": "^2.120.153"
   }
 }

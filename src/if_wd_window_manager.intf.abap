@@ -3,6 +3,7 @@ INTERFACE if_wd_window_manager PUBLIC.
   METHODS create_external_window
     IMPORTING
       url           TYPE string
+      !title        TYPE string OPTIONAL
     RETURNING
       VALUE(window) TYPE REF TO if_wd_window.
 

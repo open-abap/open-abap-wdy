@@ -10,13 +10,17 @@ CLASS cl_wd_utilities DEFINITION
       IMPORTING
         application_name TYPE string
         namespace        TYPE string OPTIONAL
+        in_host          TYPE string OPTIONAL
+        in_port          TYPE string OPTIONAL
+        in_protocol      TYPE string OPTIONAL
+        in_parameters    TYPE tihttpnvp OPTIONAL
       EXPORTING
         out_absolute_url TYPE string.
 
     CLASS-METHODS get_otr_text_by_alias
       IMPORTING
         !alias            TYPE string
-        !language         TYPE string OPTIONAL
+        !language         TYPE sy-langu OPTIONAL
       RETURNING
         VALUE(alias_text) TYPE string.
 
